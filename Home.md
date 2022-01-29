@@ -1,1 +1,1 @@
-![Image](https://www.dropbox.com/s/hgzo626edt8prvl/repository-open-graph-template.png?dl=0)
+![](https://raw.githubusercontent.com/kazu55/protection-wireless/master/repository-open-graph-template.png)![Image]
