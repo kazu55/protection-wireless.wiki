@@ -1,2 +1,1 @@
-Welcome to the protection-wireless wiki!
-
+![](https://www.dropbox.com/s/hgzo626edt8prvl/repository-open-graph-template.png?dl=1)
