@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/hgzo626edt8prvl/repository-open-graph-template.png?dl=1)
+![Image](https://www.dropbox.com/s/hgzo626edt8prvl/repository-open-graph-template.png?dl=0)
