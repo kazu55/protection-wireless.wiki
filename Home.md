@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/kazu55/protection-wireless/master/repository-open-graph-template.png)![Image]
+![](https://raw.githubusercontent.com/kazu55/protection-wireless/master/repository-open-graph-template.png)
